@@ -1,0 +1,126 @@
+
+body{
+   font-family: "Tajawal", sans-serif ;
+   color: #919191;
+   background-color: black;
+}
+
+
+.navbar{
+  color: white !important;
+}
+
+
+
+/* home */
+.main-page{
+  background-image: 
+    linear-gradient(to right, rgba(255,255,255,0.1)  1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255,255,255,0.1)  1px, transparent 1px);
+  background-size: 60px 60px; 
+}
+.main-page h1{
+  font-size: 70px;
+}
+.orangeword{
+  color: #FA9F1E;
+}
+.hello{
+  border-color:#FA9F1E !important;
+  padding: 6px 25px;
+  margin: 30px;
+  display: inline-block;
+}
+.container-50{
+  width: 50%;
+  margin: auto !important;
+  text-align: center;
+}
+.container-50 h3{
+  color: #FA9F1E ;
+  font-weight: bold;
+}
+.container-50 i {
+  color: #FF6900 ;
+  font-size: 24px;
+}
+.container-50 p{
+  color: gray;
+  margin: 0;
+}
+.container-50 .col{
+  border-radius: 20px;
+  background-color: #141414;
+}
+
+
+
+/* cards */
+.hover-card {
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+.hover-card:hover {
+  transform: translateY(-5px);
+}
+.card-img-container {
+  overflow: hidden; 
+  border-top-left-radius: 1rem;
+  border-top-right-radius: 1rem;
+}
+.card-img-container img {
+  transition: transform 0.3s ease-in-out;
+}
+.hover-card:hover .card-img-container img {
+  transform: scale(1.1);
+}
+.card-title-hover {
+  transition: color 0.3s ease-in-out;
+}
+.hover-card:hover .card-title-hover {
+  color: #FF6900 !important; 
+}
+.btn-hover {
+  color: #FF6900; 
+  border-color: #FF6900;
+  background-color: #2E1E14;
+  transition: 0.3s ease-in-out;
+}
+.hover-card:hover .btn-hover {
+  background-color: #FF6900;
+  color: white !important;
+}
+.show-all{
+  transition: 0.3s ease-in-out;
+}
+.show-all:hover{
+  transform: translateY(-3px);
+}
+
+
+.dark-button, .footer-list , .footer-icon, .search-list{
+  transition: 0.3s ease-in-out;
+}
+.dark-button:hover{
+  border: 1px solid #FF6900 !important;
+  background-color: #2E1E14;
+  color: #FF6900 !important;
+}
+
+.footer-list:hover{
+  color: #FF6900 !important;
+}
+
+.footer-icon:hover{
+  background-color: #FF6900 !important;
+}
+
+
+
+.search-list:hover{
+  border-color: #FF6900 !important;
+}
+
+.page-number:hover{
+  border-color: #FF6900 !important;
+}
